@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.120.0](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.119.2...v0.120.0) (2026-12-22)
+
+
+### Features
+
+* refuse with the code -32012 when the provider serves no Claude model (IJAI-9175) ([#1894](https://github.com/agentclientprotocol/claude-agent-acp/issues/1894)) ([b97c001](https://github.com/agentclientprotocol/claude-agent-acp/commit/b97c001e520436beea9bd398b0d907022f8ccaaf))
+
 ## [0.119.2](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.119.1...v0.119.2) (2026-12-22)
 
 
